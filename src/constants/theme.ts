@@ -3,28 +3,51 @@
  * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
  */
 
-import '@/global.css';
+import '@/global.css'
 
-import { Platform } from 'react-native';
+import { Platform } from 'react-native'
 
 export const Colors = {
   light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
+    text: '#201e1d',
+    background: '#f5ead8',
+    backgroundElement: '#ebddc5',
+    backgroundSelected: '#dcd3c4',
+    textSecondary: '#7d766c',
+    primary: '#aebf92',
+    primaryText: '#1c2214',
+    secondary: '#d67f48',
+    secondaryText: '#fff2eb',
+    border: '#fff7e6',
+    divider: '#d9cfc0',
+    transparent: 'transparent',
   },
   dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
+    text: '#f2ebdc',
+    background: '#16130f',
+    backgroundElement: '#211d17',
+    backgroundSelected: '#2b2620',
+    textSecondary: '#9c927e',
+    primary: '#ccdbb2',
+    primaryText: '#272e1b',
+    secondary: '#ffc6a5',
+    secondaryText: '#402310',
+    border: '#fff7e6',
+    divider: '#3a3329',
+    transparent: 'transparent',
   },
-} as const;
+} as const
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
+export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark
+
+export const HeadingFont = 'Caprasimo_400Regular'
+
+export const BodyFont = {
+  regular: 'Figtree_400Regular',
+  medium: 'Figtree_500Medium',
+  semiBold: 'Figtree_600SemiBold',
+  bold: 'Figtree_700Bold',
+} as const
 
 export const Fonts = Platform.select({
   ios: {
@@ -49,7 +72,7 @@ export const Fonts = Platform.select({
     rounded: 'var(--font-rounded)',
     mono: 'var(--font-mono)',
   },
-});
+})
 
 export const Spacing = {
   half: 2,
@@ -59,7 +82,7 @@ export const Spacing = {
   four: 24,
   five: 32,
   six: 64,
-} as const;
+} as const
 
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0
+export const MaxContentWidth = 800
